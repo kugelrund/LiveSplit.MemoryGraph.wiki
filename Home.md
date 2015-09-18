@@ -1,6 +1,5 @@
 # Known values for some Games
-* Deus Ex: Human Revolution
-* Hitman: Absolution
+* [https://github.com/kugelrund/LiveSplit.MemoryGraph/wiki/Deus-Ex:-Human-Revolution](Deus Ex: Human Revolution)* Hitman: Absolution
 * Quake (JoeQuake)
 * Quake II (Q2PRO)
 * Star Trek: Voyager - Elite Force
